@@ -59,6 +59,7 @@ Depth 10+ = very strong but slow in JS
 * The board redraws completely every animation frame for smooth effects.
 * The AI always plays as **Player 1** in vs AI mode (you can modify easily).
 * Need to work on the race condition for mouse events.
+* The logic for a draw is yet to be implemented.
 ---
 
 ## 📄 License
